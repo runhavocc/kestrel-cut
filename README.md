@@ -6,6 +6,8 @@
 
 Open-source AI prompt video editor for Windows 11.
 
+<p align="center"><img src="demo.gif" width="960" alt="KestrelCut demo"></p>
+
 **[Download Windows 64-bit `.exe` (No Python Required)](https://github.com/runhavocc/kestrel-cut/releases/latest)**
 
 Extract the zip. To link the suite apps, extract every zip into the same parent folder. Needs [FFmpeg](https://ffmpeg.org/download.html) (`ffmpeg`, `ffprobe`) on PATH. Captions in the `.exe` run on the CPU. The build is unsigned, so SmartScreen may warn: choose **More info**, then **Run anyway**.
@@ -60,6 +62,12 @@ Drop `.mp4 .mkv .webm .mov .mp3 .wav` files on the window, then edit on the time
 - Prompts: `add bass boost, reverb, and normalize loudness`, `freeze frame at 0:05 for 1.5 seconds`,
   `smooth slow mo 0.25x`, `privacy blur box`, `detect beats`, `save thumbnail at 0:03`.
 - Audio FX and adjustments are heard and seen in the export, not the preview.
+
+## FAQ
+
+### Why does Windows SmartScreen warn on the `.exe`?
+
+The builds are unsigned. Code-signing certificates typically cost $100-300+ a year, and this is a free open-source project. SmartScreen warns about unsigned or little-known downloads; choose **More info**, then **Run anyway**. The full Python source code is in this repository, so you can read it or run the app from source instead.
 
 ## Why This vs. Paid/Bloated Apps
 
